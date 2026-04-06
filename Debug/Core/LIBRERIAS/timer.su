@@ -1,0 +1,4 @@
+../Core/LIBRERIAS/timer.c:18:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/LIBRERIAS/timer.c:34:6:TIMER_PROCEDIMIENTOS	8	static
+../Core/LIBRERIAS/timer.c:46:6:TIMER_INIT	8	static
+../Core/LIBRERIAS/timer.c:53:6:TIMER_MIDE	8	static
